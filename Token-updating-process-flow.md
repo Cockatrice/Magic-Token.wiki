@@ -22,3 +22,5 @@
 2. Compare the input file and the output file to check for errors. At a minimum, make sure each token created in the first pass has at least one `<reverse-related>` field that was added by the script.
 3. Commit and push with the set name as the commit message, and mark the commit as `second pass`.
 4. Create a release for the set.
+
+If the parser throws errors, the input data is probably incorrect. The parser won't be able to pick up novel token creation methods from set to set.
