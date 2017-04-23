@@ -16,7 +16,7 @@
   The script requires an AllCards.json from mtgjson and a tokens XML file.
   * The -j argument will allow you to specify the path of the JSON input. It is `./AllCards.json` by default.
   * The -d argument will download a copy of AllCards.json to the current directory. Implies that -j is not used.
-  * The -r argument will change the URL queried for AllCards.json
+    * The -r argument will change the URL queried for AllCards.json when downloading.
   * The -x argument will allow you to change the path of the input file. It is `./tokens.xml` by default.
   * The -o argument will allow you to change the path of the output file. It is `./tokensOut.xml` by default.
 2. Compare the input file and the output file to check for errors. At a minimum, make sure each token created in the first pass has at least one `<reverse-related>` field that was added by the script.
