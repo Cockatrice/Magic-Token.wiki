@@ -1,5 +1,12 @@
 # Updating
 
+```
+Remember to update the version on every change!
+
+Version schema: "YYYYMMDD"
+(Alphabetical letters can be attached in ascending order for multiple changes on the same day)
+```
+
 ## First pass (before mtgjson updates)
 
 1. Find the article on http://magic.wizards.com/en/articles that displays all the new tokens in the set.  
