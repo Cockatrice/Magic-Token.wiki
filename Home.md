@@ -5,6 +5,7 @@ Welcome to the Magic-Token wiki!
 - [Full List of Tokens per Set (@Sryfall)](https://scryfall.com/sets?type=token)
 - [Full List of Tokens (@MTG Wiki)](https://mtg.gamepedia.com/Token/Full_List)
 - [Custom Tokens & Token Collection Thread (@MTG Salvation)](http://www.mtgsalvation.com/forums/community-forums/creativity/artwork/340749-official-custom-tokens-token-collection-thread)
+- [Comprehensive Resource about MtG Tokens (@MTG.onl)](https://www.mtg.onl/)
 
 
 ### Documentation:
@@ -12,17 +13,24 @@ Welcome to the Magic-Token wiki!
 
 - The `<reverse-related>` key connects a card to a certain token.
 That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked.
-However, you can adjust the quantity of tokens that are created to match the cards need:
-    ```xml
-    <!-- no count / one token will be created -->
-    <reverse-related>Goblin Instigator</reverse-related>
+    - You can adjust the quantity of tokens that are created to match the cards need:
+        ```xml
+        <!-- no count / one token will be created -->
+        <reverse-related>Goblin Instigator</reverse-related>
 
-    <!-- count "2" / two tokens will be created -->
-    <reverse-related count="2">Goblin Marshal</reverse-related>
+        <!-- count "2" / two tokens will be created -->
+        <reverse-related count="2">Goblin Marshal</reverse-related>
 
-    <!-- count "x" / dialog box will ask how many -->
-    <reverse-related count="x">Goblin Goliath</reverse-related>
+        <!-- count "x" / dialog box will ask how many -->
+        <reverse-related count="x">Goblin Goliath</reverse-related>
 
-    <!-- count "x=2" / dialog box will ask how many, 2 pre set as default -->
-    <reverse-related count="x=2">Goblin Gathering</reverse-related>
-    ```
+        <!-- count "x=2" / dialog box will ask how many, 2 pre set as default -->
+        <reverse-related count="x=2">Goblin Gathering</reverse-related>
+        ```
+    - Exclude certain token relations from the create `All tokens` option
+        ```xml
+        <!-- exclude set / the all token option will only create 2 bears, not 2+4 -->
+        <reverse-related count="2">Grizzly Fate</reverse-related>
+        <reverse-related count="4" exclude="exclude">Grizzly Fate</reverse-related>
+        ```
+        In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) as all `<reverse-related>` entries are not marked for exclusion.
