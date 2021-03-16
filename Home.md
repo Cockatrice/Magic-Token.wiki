@@ -34,4 +34,4 @@ That way Cockatrice can pick the information up and displays the correct token i
         <reverse-related count="2">Grizzly Fate</reverse-related>
         <reverse-related count="4" exclude="exclude">Grizzly Fate</reverse-related>
         ```
-        In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) as all `<reverse-related>` entries are not marked for exclusion.
+        In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) or [Trostani's Summoner](https://scryfall.com/card/dgm/110/trostanis-summoner) as all `<reverse-related>` entries are not marked for exclusion.
