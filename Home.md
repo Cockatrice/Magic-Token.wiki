@@ -13,7 +13,8 @@ Welcome to the Magic-Token wiki!
 *(First draft, complete file structure not covered yet)*
 
 - The `<reverse-related>` key connects a card to a certain token.
-That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked.
+That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked. This information is placed at the end of the token data and contains card names that create that particular token, as well as information about the created quantity.
+
     - You can adjust the quantity of tokens that are created to match the cards need:
         ```xml
         <!-- no count / one token will be created -->
