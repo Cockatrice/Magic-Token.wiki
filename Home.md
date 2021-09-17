@@ -12,7 +12,8 @@ Welcome to the Magic-Token wiki!
 ### Documentation:
 *(First draft, complete file structure not covered yet)*
 
-- The `<reverse-related>` key connects a card to a certain token.
+- The `<reverse-related>` key connects a card to a certain token. <kbd>Main Case</kbd><br />
+**It lists a card, which the parent token can be created from.**<br /><br />
 That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked. This information is placed at the end of the token data and contains card names that create that particular token, as well as information about the created quantity.
 
     - You can adjust the quantity of tokens that are created to match the cards need:
@@ -36,3 +37,7 @@ That way Cockatrice can pick the information up and displays the correct token i
         <reverse-related count="4" exclude="exclude">Grizzly Fate</reverse-related>
         ```
         In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) or [Trostani's Summoner](https://scryfall.com/card/dgm/110/trostanis-summoner) as all `<reverse-related>` entries are not marked for exclusion.
+
+- The `<related>` key connects a token to a certain token.<br />
+**It lists a token, the parent token can create.**<br /><br/>
+
