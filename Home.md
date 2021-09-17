@@ -14,7 +14,10 @@ Welcome to the Magic-Token wiki!
 
 - The `<reverse-related>` key connects a card to a certain token. <kbd>Main Case</kbd><br />
 **It lists a card or token, which the parent token can be created from - his source.**<br /><br />
-That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked. This information is placed at the end of the token data and contains card names that create that particular token, as well as information about the created quantity.
+That way Cockatrice can pick the information up and displays the correct token in the right click menu of a card and will create a single copy of that token when clicked. This information is placed at the end of the token data and contains card names that create that particular token, as well as information about the created quantity.<br />
+This is the most used case as it allows to link the external cards/token creators to the in this file described token details:<br />
+`Token <---(reverse-related)--- Card`
+
     ```xml
     <!-- right clicking the named card will allow you to create the parent token: "Goblin" -->
     <reverse-related>Goblin Instigator</reverse-related>
@@ -43,9 +46,12 @@ That way Cockatrice can pick the information up and displays the correct token i
         In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) or [Trostani's Summoner](https://scryfall.com/card/dgm/110/trostanis-summoner) as all `<reverse-related>` entries are not marked for exclusion.
 
 - The `<related>` key connects a token to a certain token.<br />
-**It lists a token, the parent token can create - his output.**<br />
+**It lists a token, the parent token can create - his output.**<br /><br />
+This is mostly used for edge cases where a token (e.g. an Emblem) creates another token:<br />
+`Token ---(related)---> Token`
 
     ```xml
     <!-- right clicking the parent token will allow you to create the named token: "Kraken" -->
     <related>Kraken</related>
     ```
+    <sub>(This is not yet uniformly handled and sometimes reverse-related is still used, or both are used)</sub>
