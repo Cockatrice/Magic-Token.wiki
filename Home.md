@@ -43,7 +43,7 @@ This is the most used case as it allows to link the external cards/token creator
         <reverse-related count="2">Grizzly Fate</reverse-related>
         <reverse-related count="4" exclude="exclude">Grizzly Fate</reverse-related>
         ```
-        In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace) or [Trostani's Summoner](https://scryfall.com/card/dgm/110/trostanis-summoner) as all `<reverse-related>` entries are not marked for exclusion.
+        In contrast, the option will create 3 different tokens at once for [Bestial Menace](https://scryfall.com/card/mm2/141/bestial-menace), [Trostani's Summoner](https://scryfall.com/card/dgm/110/trostanis-summoner) or e.g. [Somberwald Beastmaster](https://scryfall.com/card/mic/30/somberwald-beastmaster) as all `<reverse-related>` entries are not marked for exclusion.
 
 - The `<related>` key connects a token to a certain token.<br />
 **It lists a token, the parent token can create - his output.**<br /><br />
