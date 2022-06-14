@@ -27,6 +27,8 @@ Version schema: "YYYYMMDD"
 (This step is not required for sets that are entirely reprints.)  
 1. Run the script at https://github.com/Psithief/Cockatrice-tokens-parser  
    The script requires an AllCards.json from mtgjson and a tokens XML file.
+   > ⚠️ [This script is no longer available](https://github.com/Cockatrice/Magic-Token/pull/147#issuecomment-1150637765).
+
    * The `-j` argument will allow you to specify the path of the JSON input. It is `./AllCards.json` by default.
 
    * The `-d` argument will download a copy of AllCards.json to the current directory. Implies that `-j` is not used.
