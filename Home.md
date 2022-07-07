@@ -7,6 +7,7 @@ Welcome to the Magic-Token wiki!
 - [Custom Tokens & Token Collection Thread (@MTG Salvation)](http://www.mtgsalvation.com/forums/community-forums/creativity/artwork/340749-official-custom-tokens-token-collection-thread)
 - [Comprehensive Resource about MtG Tokens (@MTG.onl)](https://www.mtg.onl/)
 - [Wizards Article Archive (Search for "Tokens of")](https://magic.wizards.com/en/articles/archive/)
+- [Some Information about when Wizards started to print tokens](https://www.mtgsalvation.com/forums/magic-fundamentals/magic-general/331175-wizards-and-tokens)
 
 
 ### Documentation:
