@@ -9,7 +9,7 @@ Welcome to the Magic-Token wiki!
 - [Wizards Article Archive (Search for "Tokens of")](https://magic.wizards.com/en/articles/archive/)
 - [Some Information about when Wizards started to print tokens](https://www.mtgsalvation.com/forums/magic-fundamentals/magic-general/331175-wizards-and-tokens) / [Some other](https://github.com/Cockatrice/Magic-Token/pull/168#issuecomment-1178447607)
 
-### Contributing
+### Contributing:
 See [Contributing to the Cockatrice Tokens File](https://github.com/Cockatrice/Cockatrice/wiki/Contributing-to-the-Cockatrice-Tokens-File)
 
 ### Documentation:
